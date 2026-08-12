@@ -1,0 +1,6 @@
+Metric,Value
+Dataset rows,100
+Dataset columns,17
+Training rows,80
+Testing rows,20
+Accuracy,55.00%

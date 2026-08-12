@@ -1,0 +1,2 @@
+student_id,graduation_year,gender_encoded,programming_score,database_score,problem_solving_score,communication_score,cloud_score,teamwork_score,aptitude_score,industry_training_encoded,internship_encoded,projects_completed,industry_requirement_score,overall_skill_score,predicted_skill_gap_category
+CSE1001,2027,0,54.0,,33.0,51.0,97.0,48.0,89.0,1,0,4,69.0,59.71,Low
